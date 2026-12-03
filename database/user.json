@@ -1,0 +1,94 @@
+
+{
+  "name": "Marcos",
+  "profession": "Doctor Neurologist",
+  "age": 24,
+  "residence": "Bangladesh",
+  "freelance": "Available",
+  "address": "Dhaka, Bangladesh",
+
+  "languages": [
+    "Bangla",
+    "English",
+    "Spanish"
+  ],
+
+  "language_percentages": [
+    "100%",
+    "80%",
+    "60%"
+  ],
+
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "PHP",
+    "WordPress"
+  ],
+
+  "skill_percentages": [
+    "90%",
+    "85%",
+    "80%",
+    "75%",
+    "85%"
+  ],
+
+  "extra_skills": [
+    "Bootstrap, Materialize",
+    "Stylus, Sass, Less",
+    "Gulp, Webpack, Grunt",
+    "GIT Knowledge"
+  ],
+
+  "work_place": "OHSU Hospital",
+
+  "title": [
+    "Doctor neurologists",
+    "in OHSU Hospital"
+  ],
+
+  "hero_desc": "Lorem Ipsum Dolor Sit Amet, Consectetur Adipiscing Elit. Et, Volutpat Feugiat Placerat Lobortis. Natoque Rutrum Semper Sed Suspendisse Nunc Lectus.",
+
+  "button_text": "HIRE ME",
+
+  "social_media": [
+    "Facebook",
+    "Instagram",
+    "Twitter",
+    "LinkedIn",
+    "YouTube",
+    "Dribbble"
+  ],
+
+  "service_title": "My Services",
+
+  "service_desc": "Amet Minim Mollit Non Deserunt Ullamco Est Sit Aliqua Dolor Do Amet Sint. Velit Officia Consequat Duis Enim Velit Mollit. Lorem Ipsum",
+
+  "service_name": [
+    "Web Development",
+    "UI/UX Design",
+    "Sound Design",
+    "Game Design",
+    "Photography",
+    "Advertising"
+  ],
+
+  "service_details": [
+    "Blog, E-Commerce",
+    "Mobile App, Website Design",
+    "Voice Over, Beat Making",
+    "Character Design, Props & Objects",
+    "Portrait, Product Photography",
+    "Lorem Ipsum Dolor Sit Amet, Consectetur Adipiscing Elit. Vitae Nulla Diam In Ac Dictum A Urna Viverra Morbi."
+  ],
+
+  "famous_words": [
+    "Lorem Ipsum Dolor Sit Amet"
+  ],
+
+  "famous_name": [
+    "Marcos"
+  ]
+}
