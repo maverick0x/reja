@@ -199,12 +199,137 @@
           </div>
         </div>
         <div class="marginer"></div>
-        <div class="left_4"></div>
-        <div class="marginer"></div>
-        <div class="left_5"></div>
+        <div class="left_5">
+          <div class="extra_skills">Extra Skills</div>
+          <div class="left_5-1">
+            <div class="extra_skill_icon">
+              <img src="icon/rectangle.svg" alt="rectangle">
+            </div>
+            <div class="extra_skill">
+              <%=user.extra_skills[0]%>
+            </div>
+          </div>
+          <div class="left_5-1">
+            <div class="extra_skill_icon">
+              <img src="icon/rectangle.svg" alt="rectangle">
+            </div>
+            <div class="extra_skill">
+              <%=user.extra_skills[1]%>
+            </div>
+          </div>
+          <div class="left_5-1">
+            <div class="extra_skill_icon">
+              <img src="icon/rectangle.svg" alt="rectangle">
+            </div>
+            <div class="extra_skill">
+              <%=user.extra_skills[2]%>
+            </div>
+          </div>
+          <div class="left_5-1">
+            <div class="extra_skill_icon">
+              <img src="icon/rectangle.svg" alt="rectangle">
+            </div>
+            <div class="extra_skill">
+              <%=user.extra_skills[3]%>
+            </div>
+          </div>
+        </div>
         <div class="marginer"></div>
       </div>
-      <div class="midd_frame"></div>
+      <div class="midd_frame">
+        <div class="midd_frame_profile">
+          <div class="midd_frame_profile-icons">
+            <div class="icons-block-1">
+              <img src="icon/Ellipse 15.svg" alt="rectangle">
+            </div>
+            <div class="icons-block-2">
+              <img src="icon/Ellipse 12.svg" alt="rectangle">
+            </div>
+            <div class="icons-block-3">
+              <img src="icon/Rectangle 51.svg" alt="rectangle">
+            </div>
+            <div class="icons-block-4">
+              <img src="icon/Ellipse 12.svg" alt="rectangle">
+            </div>
+            <div class="icons-block-5">
+              <img src="icon/Rectangle 52.svg" alt="rectangle">
+            </div>
+            <div class="icons-block-6">
+              <img src="icon/Ellipse 15.svg" alt="rectangle">
+            </div>
+            <div class="icons-block-7">
+              <img src="icon/Polygon 1.svg" alt="rectangle">
+            </div>
+          </div>
+          <div class="midd_frame_profile-container">
+            <div class="container_left">
+              <div class="midd_frame_profile-title">
+                <%=user.title[0]%> <br>
+                  <%=user.title[1]%>
+              </div>
+              <div class="midd_frame_profile-description">
+                <%=user.hero_desc%>
+              </div>
+              <div class="midd_frame_profile-btn">
+                <div><%=user.button_text%></div>
+                <img src="icon/Frame.svg" alt="">
+              </div>
+            </div>
+            <div class="container_right">
+              <img src="images/profile-image.png" alt="">
+            </div>
+          </div>
+
+        </div>
+        <div class="midd_frame_services">
+          <div class="midd_frame_services-about">
+            <div class="title"><%=user.service_title%></div>
+            <div class="desc"><%=user.service_desc%></div>
+          </div>
+          <div class="midd_frame_services-wrapper">
+            <div class="wrapper_item">
+              <div class="wrapper_item-img">
+                <img src="icon/Icons_coding.svg" alt="coding">
+              </div>
+              <div class="wrapper_item-name"><%=user.service_name[0]%></div>
+              <div class="wrapper_item-detail"><%=user.service_details[0]%></div>
+            </div>
+            <div class="wrapper_item">
+              <div class="wrapper_item-img">
+                <img src="icon/Icons_illustration.svg" alt="illustration">
+              </div>
+              <div class="wrapper_item-name"><%=user.service_name[1]%></div>
+              <div class="wrapper_item-detail"><%=user.service_details[1]%></div>
+            </div>
+            <div class="wrapper_item">
+              <div class="wrapper_item-img">
+                <img src="icon/Icons_Microphone.svg" alt="Microphone">
+              </div>
+              <div class="wrapper_item-name"><%=user.service_name[2]%></div>
+              <div class="wrapper_item-detail"><%=user.service_details[2]%></div>
+            </div>
+            <div class="wrapper_item">
+              <div class="wrapper_item-img">
+                <img src="icon/Icons_game-development.svg" alt="game-developmen">
+              </div>
+              <div class="wrapper_item-name"><%=user.service_name[3]%></div>
+              <div class="wrapper_item-detail"><%=user.service_details[3]%></div>
+            </div>
+            <div class="wrapper_item">
+              <div class="wrapper_item-img">
+                <img src="icon/Icons_Photographer.svg" alt="Photographer">
+              </div>
+              <div class="wrapper_item-name"><%=user.service_name[4]%></div>
+              <div class="wrapper_item-detail"><%=user.service_details[4]%></div>
+            </div>
+            <div class="wrapper_item">
+              <div class="wrapper_item-name"><%=user.service_name[5]%></div>
+              <div class="wrapper_item-detail"><%=user.service_details[5]%></div>
+              <div class="wrapper_item-order">ORDER NOW ></div>
+            </div>
+          </div>
+        </div>
+      </div>
       <div class="right_frame"></div>
     </div>
   </div>

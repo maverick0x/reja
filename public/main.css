@@ -22,7 +22,7 @@ body {
     flex-direction: row;
     align-items: center;
     margin-top: 2px;
-    background: #f7f6b9;
+    background: #f0f0f6;
 }
 
 .main_frame .left_frame {
@@ -42,6 +42,7 @@ body {
     margin-right: 27px;
     display: flex;
     flex-direction: column;
+    padding-bottom: 100px;
 }
 
 .main_frame .right_frame {
@@ -200,7 +201,7 @@ body {
     position: relative;
     width: 220px;
     height: 153px;
-    margin-top: 25px;
+    /* margin-top: 25px; */
     margin-left: 45px;
 }
 
@@ -257,7 +258,7 @@ body {
     position: relative;
     width: 220px;
     height: 252px;
-    margin-top: 25px;
+    /* margin-top: 25px; */
     margin-left: 45px;
 }
 
@@ -288,18 +289,11 @@ body {
     text-transform: capitalize;
 }
 
-.left_4-1 .skill {}
-
-.left_4-1 .skill_percentages {}
-
-.left_4 .border {}
-
-
 .main_frame .left_frame .left_5 {
     position: relative;
     width: 186px;
     height: 148px;
-    margin-top: 25px;
+    /* margin-top: 25px; */
     margin-left: 45px;
 }
 
@@ -325,3 +319,227 @@ body {
 
 }
 
+.left_frame .left_5 .extra_skills {
+    font-family: "Inter";
+    font-style: Medium;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 123.6%;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.left_frame .left_5 .left_5-1 {
+    margin-top: 10px;
+    color: #767676;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.midd_frame_profile {
+    position: relative;
+    background: white;
+}
+
+.midd_frame_profile-icons {
+    width: 100%;
+}
+
+.midd_frame_profile-icons div {
+    position: absolute;
+}
+
+.midd_frame_profile-icons .icons-block-1 {
+    top: 37.86px;
+    left: 36.05px;
+}
+
+.midd_frame_profile-icons .icons-block-2 {
+    top: 59.26px;
+    left: 516.55px;
+}
+
+.midd_frame_profile-icons .icons-block-3 {
+    top: 76.44px;
+    right: 57.2px;
+}
+
+.midd_frame_profile-icons .icons-block-4 {
+    bottom: 19.54px;
+    left: 84.1px;
+}
+
+.midd_frame_profile-icons .icons-block-5 {
+    bottom: 102.81px;
+    left: 370.4px;
+}
+
+.midd_frame_profile-icons .icons-block-6 {
+    bottom: 60.43px;
+    right: 400.53px;
+}
+
+.midd_frame_profile-icons .icons-block-7 {
+    bottom: 14.67px;
+    right: 37.02px;
+}
+
+.midd_frame_profile-container {
+    display: flex;
+}
+
+.container_left {
+    margin-left: 56.07px;
+}
+
+.midd_frame_profile-title {
+    margin-top: 99.15px;
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 123.6%;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.midd_frame_profile-description {
+    margin-top: 17.11px;
+    color: #767676;
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.midd_frame_profile-btn {
+    margin-top: 22.78px;
+    /* Button/Book Me */
+    width: 154px;
+    height: 51px;
+    /* Auto layout */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* padding: 16px 32px 16px 32px; */
+    background-color: #ffb400;
+    border-radius: 5px;
+}
+
+.midd_frame_profile-btn div {
+    font-family: "Inter";
+    font-style: Medium;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.container_right {
+    margin-bottom: -10px;
+}
+
+.midd_frame_services {
+    margin-top: 148.67px;
+}
+
+.midd_frame_services-about {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 123.6%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+}
+
+.desc {
+    margin-top: 25px;
+    width: 45%;
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+    color: #767676;
+}
+
+.midd_frame_services-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.wrapper_item {
+    width: 310px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 28px 0 42px 0;
+    background: white;
+}
+
+.wrapper_item-name {
+    margin-top: 26px;
+    font-family: "Inter";
+    font-style: Medium;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 123.6%;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.wrapper_item-detail {
+    margin-top: 15px;
+    width: 260px;
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+    color: #767676;
+}
+
+.wrapper_item-order {
+    margin-top: 30px;
+    font-family: "Roboto";
+    font-style: Bold;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 14px;
+    letter-spacing: 0%;
+    text-align: left;
+    color: #ffb400;
+}
