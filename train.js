@@ -42,5 +42,5 @@ class Shop {
 
 const newShop = new Shop(3, 5, 6);
 newShop.sotish("non", 2)
-newShop.qabul("non", 6)
+newShop.qabul("cola", 6)
 console.log(newShop.qoldiq())
