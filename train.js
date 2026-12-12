@@ -1,46 +1,32 @@
-const moment = require("moment");
+// function countDigits(numbers) {
+//     let count = 0;
+//     for (const ele of numbers) {
+//         const number = Number(ele);
+//         if(number || number === 0) {
+//             count++
+//         }
+//     }
+//     return count;
+// }
 
-const time = moment().format("HH:mm");
+// console.log(countDigits("ad2a54y79wet0sfgb9"));
 
-class Shop {
-    #non = "non";
-    #lagmon = "lagmon";
-    #cola = "cola";
-    constructor(non, lagmon, cola) {
-        this.non = non;
-        this.lagmon = lagmon;
-        this.cola = cola;
-    }
 
-    qoldiq() {
-        return `Hozir ${time} da ${this.non} ${this.#non} ta, ${this.lagmon} ${this.#lagmon} ta, ${this.cola} ${this.#cola} ta mavjud`;
+function checkContent(f_string, s_string) {
+    const arr1 = f_string.split("");
+    const arr2 = s_string.split("");
+
+    if(arr1.length !== arr2.length) {
+        return false;
     };
 
-    sotish(item, qty) {
-        if(item === this.#non) {
-            return this.non -= qty;
-        } else if(item === this.#lagmon) {
-            return this.lagmon -= qty;
-        } else if(item === this.#cola) {
-            return this.cola -= qty;
+    return arr1.every(ele => {
+        if(arr2.includes(ele)) {
+            return true;
         } else {
-            return "Mavjud emas";
+            return false;
         }
-    }
-    qabul(item, qty) {
-        if(item === this.#non) {
-            return this.non += qty;
-        } else if(item === this.#lagmon) {
-            return this.lagmon += qty;
-        } else if(item === this.#cola) {
-            return this.cola += qty;
-        } else {
-            return "Mavjud emas";
-        }
-    }
-}
+    })
+};
 
-const newShop = new Shop(3, 5, 6);
-newShop.sotish("non", 2)
-newShop.qabul("cola", 6)
-console.log(newShop.qoldiq())
+console.log(checkContent("mitgroup", "gmtiprou"));
